@@ -1,38 +1,44 @@
 # 🦛 DigitalHippo
 
-DigitalHippo is a modern full-stack e-commerce platform built with Next.js. It provides a clean UI, scalable architecture, and essential features required for a digital product marketplace.
+A full-stack **digital marketplace** inspired by Josh tried coding's DigitalHippo. This platform allows users to browse, purchase, and manage digital products with a modern and scalable architecture.
 
 ---
 
 ## 🚀 Features
 
-* 🛒 Product listing and browsing
-* 🔍 Search and filtering
-* 🧾 Product detail pages
-* 🛍️ Cart functionality
-* 🔐 Authentication (user login/signup)
-* 📦 Order management (if implemented)
-* ⚡ Fast performance with Next.js
-* 🎨 Styled using Tailwind CSS
+* 🛠️ Complete marketplace built from scratch in Next.js 14
+* 💻 Beautiful landing page & product pages
+* 🎨 Custom artwork included
+* 💳 Full admin dashboard
+* 🛍️ Users can buy & sell digital products
+* 🛒 Locally persisted shopping cart
+* 🔑 Authentication using Payload
+* 🖥️ Self-hostable Next.js setup
+* 🌟 Clean UI with shadcn-ui
+* ✉️ Email system (signup & purchase confirmations)
+* ✅ Admin product verification system
+* ⌨️ Fully written in TypeScript
 
 ---
 
 ## 🛠️ Tech Stack
 
-* **Frontend:** Next.js, React, TypeScript
+* **Framework:** Next.js (App Router)
+* **Language:** TypeScript
 * **Styling:** Tailwind CSS
-* **Backend:** Next.js API routes / Node.js
-* **Package Manager:** Yarn
+* **Authentication:** NextAuth / Auth.js
+* **Database & CMS:** Payload CMS
+* **Payments:** Stripe
+* **Storage:** UploadThing / Cloud storage
 
 ---
 
 ## 📂 Project Structure
 
 ```
-src/            # Main source code
+src/            # Application source code
 public/         # Static assets
-components/     # Reusable UI components
-styles/         # Global styles (if any)
+node_modules/   # Dependencies
 ```
 
 ---
@@ -54,69 +60,45 @@ yarn install
 
 ### 3. Setup environment variables
 
-Create a `.env` file in the root directory and add required variables:
+Create a `.env` file and configure:
 
 ```
 NEXT_PUBLIC_APP_URL=http://localhost:3000
+DATABASE_URL=
+STRIPE_SECRET_KEY=
+NEXTAUTH_SECRET=
 ```
 
-### 4. Run the development server
+### 4. Run development server
 
 ```
 yarn dev
 ```
 
-App will run on:
-
-```
-http://localhost:3000
-```
-
 ---
 
-## 📦 Build for Production
+## 💳 Payment Flow
 
-```
-yarn build
-yarn start
-```
+* User adds product to cart
+* Proceeds to checkout
+* Stripe handles payment
+* On success → product becomes accessible
 
 ---
 
 ## 🚀 Deployment
 
-Recommended platform: **Vercel**
+Recommended: **Vercel**
 
-Steps:
-
-1. Push code to GitHub
-2. Go to [https://vercel.com](https://vercel.com)
-3. Import repository
-4. Add environment variables
-5. Deploy
+* Connect GitHub repo
+* Add environment variables
+* Deploy
 
 ---
 
 ## 📸 Screenshots
 
-*Add screenshots of your UI here*
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repo
-2. Create a new branch
-3. Make your changes
-4. Submit a pull request
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
+*Add your screenshots here*
 
 ---
 
@@ -129,4 +111,4 @@ This project is licensed under the MIT License.
 
 ---
 
-⭐ If you like this project, consider giving it a star!
+⭐ Star this repo if you found it useful!
